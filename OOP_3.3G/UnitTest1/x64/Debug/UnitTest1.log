@@ -1,0 +1,8 @@
+﻿  pch.cpp
+  Angle.cpp
+  Object.cpp
+  Triangle.cpp
+  UnitTest1.cpp
+  Generating Code...
+     Creating library F:\Project\OOP_3.3G\x64\Debug\UnitTest1.lib and object F:\Project\OOP_3.3G\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> F:\Project\OOP_3.3G\x64\Debug\UnitTest1.dll
